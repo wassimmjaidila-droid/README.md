@@ -1,0 +1,12 @@
+﻿plasma-desktop
+kwin-x11
+sddm
+mesa-vulkan-drivers
+mesa-va-drivers
+gamemode
+gamescope
+mangohud
+zram-tools
+curl
+wget
+git

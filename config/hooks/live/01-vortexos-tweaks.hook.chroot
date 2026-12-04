@@ -1,0 +1,10 @@
+﻿#!/bin/sh
+set -e
+
+printf "ALGO=zstd\nPERCENT=50\n" > /etc/default/zramswap
+systemctl enable zramswap || true
+
+printf "vm.swappiness=10\nnet.core.rmem_max=16777216\nnet.core.wmem_max=16777216\n" > /etc/sysctl.d/99-vortexos-gaming.conf
+
+apt-get clean
+rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
